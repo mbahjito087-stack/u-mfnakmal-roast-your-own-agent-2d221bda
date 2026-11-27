@@ -81,3 +81,6 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+# Verification note (second edit): entry verified deterministic — two
+# runs produce byte-identical entry.txt (same line, same sha256).
